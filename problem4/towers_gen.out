@@ -1,0 +1,17 @@
+lights <= 3 done, 1 strict towers so far, 0s
+lights <= 4 done, 2 strict towers so far, 0s
+lights <= 5 done, 3 strict towers so far, 0s
+lights <= 6 done, 5 strict towers so far, 0s
+lights <= 7 done, 6 strict towers so far, 0s
+lights <= 8 done, 9 strict towers so far, 7s
+n= 9 strict towers   1 | Vega-embeddable   1 | not embeddable   0 (with slack   0) | embeddable&slack   1 | "exactly one strict frame" <=> embeddable holds for 0/1
+n=10 strict towers   1 | Vega-embeddable   1 | not embeddable   0 (with slack   0) | embeddable&slack   1 | "exactly one strict frame" <=> embeddable holds for 1/1
+n=11 strict towers   1 | Vega-embeddable   1 | not embeddable   0 (with slack   0) | embeddable&slack   1 | "exactly one strict frame" <=> embeddable holds for 1/1
+n=12 strict towers   2 | Vega-embeddable   1 | not embeddable   1 (with slack   0) | embeddable&slack   1 | "exactly one strict frame" <=> embeddable holds for 2/2
+n=13 strict towers   1 | Vega-embeddable   1 | not embeddable   0 (with slack   0) | embeddable&slack   1 | "exactly one strict frame" <=> embeddable holds for 1/1
+n=14 strict towers   3 | Vega-embeddable   1 | not embeddable   2 (with slack   1) | embeddable&slack   1 | "exactly one strict frame" <=> embeddable holds for 3/3
+Theorem 9.12 (a)<=>(b)<=>(c)<=>(d)<=>(e) violations: 0
+
+real	0m7.143s
+user	0m7.241s
+sys	0m0.044s

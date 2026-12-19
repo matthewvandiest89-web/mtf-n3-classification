@@ -1,0 +1,7 @@
+deletion lemma verified 3<=i<=15
+positives (random induced subgraphs of Upsilon_i, i<=6): 300 all accepted and realised
+random triangle-free graphs n=5..10: agree on all 400; {'emb': 356, 'non': 44}
+
+real	1m49.088s
+user	1m46.963s
+sys	0m0.072s

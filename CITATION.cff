@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Maximal triangle-free graphs with minimum degree at least n/3"
+authors:
+  - family-names: "van Diest"
+    given-names: "Matthew Leroy"
+    orcid: "https://orcid.org/0009-0004-7741-2537"
+version: "1.0.0"
+doi: "10.5281/zenodo.25429636"
+date-released: "2026-12-19"
+license:
+  - "Apache-2.0"
+  - "CC-BY-4.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25429636"
+    description: "Archived copy on Zenodo"
+repository-code: "https://github.com/matthewvandiest89-web/mtf-n3-classification"
+keywords:
+  - "triangle-free graphs"
+  - "minimum degree"
+  - "Andrásfai graphs"
+  - "Vega graphs"
+  - "blow-ups"
+  - "Lean 4"
+  - "formal verification"
+abstract: >-
+  A complete classification of the maximal triangle-free graphs on n vertices with minimum degree at
+  least n/3, in particular of those with minimum degree exactly n/3 (Problem 3 of J. Li and X. Li,
+  arXiv:2609.24097), and a negative answer to Problem 4 of Li and Li (Question 5.4 of Łuczak, Polcyn
+  and Reiher) under each of three readings of "blow-up". The proof, including all finite
+  computations, is formalized in Lean 4 / Mathlib. Paper: CC BY 4.0; code: Apache 2.0.

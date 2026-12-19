@@ -1,0 +1,29 @@
+L2: 14 vertices, MTF True, twin-free True, 3-col False, 4-col True
+  n=14: slack blow-up exists: False
+  n=15: slack blow-up exists: False
+  n=16: slack blow-up exists: False
+  n=17: slack blow-up exists: False
+  n=18: slack blow-up exists: False
+  n=19: slack blow-up exists: False
+  n=20: slack blow-up exists: False
+  n=21: slack blow-up exists: True
+(a) G = L2[m], m = [2, 1, 2, 1, 1, 2, 2, 1, 1, 1, 2, 2, 2, 1] (own search first finds [2, 1, 2, 1, 1, 2, 2, 1, 1, 1, 2, 2, 2, 1] )
+   n = 21  degrees: {8: 1, 7: 20}
+   triangle-free True  maximal triangle-free True
+   delta >= n/3: True  delta = n/3: True  vertex of degree > n/3: True
+   3-colourable: False  4-colouring found: True
+   twin quotient has 14 vertices, sizes [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2]  iso to L2: True
+Vega: our hexagon a v c u b w and Li-Li's cycle a w b u c v a give identical labelled graphs, i=2..8, all mu,nu; all are MTF, twin-free, of order 3i+7-mu-nu
+(b) G15: n=15, MTF True; quotient has 13 vertices, iso to paper's F_1(0120) graph6 LsaAR@oK_m?{B[: True
+   Upsilon_3^{00}: induced embedding (quotient vertex -> Vega label): {0: 'a', 1: 'u', 2: 3, 3: 'b', 4: 'v', 5: 2, 6: 4, 7: 1, 8: 'x', 9: 'c', 10: 6, 11: 7, 12: 'w'}  missing: [0, 5, 'y']
+   Upsilon_3^{01}: induced embedding (quotient vertex -> Vega label): {0: 'a', 1: 'u', 2: 3, 3: 'b', 4: 'v', 5: 2, 6: 4, 7: 1, 8: 'x', 9: 'c', 10: 6, 11: 7, 12: 'w'}  missing: [0, 'y']
+   Upsilon_3^{10}: induced embedding (quotient vertex -> Vega label): {0: 'a', 1: 'u', 2: 3, 3: 'b', 4: 'v', 5: 2, 6: 4, 7: 1, 8: 'x', 9: 'c', 10: 6, 11: 7, 12: 'w'}  missing: [0, 5]
+   Upsilon_3^{11}: induced embedding (quotient vertex -> Vega label): {0: 'a', 1: 'u', 2: 3, 3: 'b', 4: 'v', 5: 2, 6: 4, 7: 1, 8: 'x', 9: 'c', 10: 6, 11: 7, 12: 'w'}  missing: [0]
+   Upsilon_3^{00}[m] with m = {0: 0, 1: 1, 2: 1, 3: 1, 4: 1, 5: 0, 6: 1, 7: 1, 'a': 2, 'v': 1, 'c': 1, 'u': 1, 'b': 2, 'w': 1, 'x': 1, 'y': 0}  is isomorphic to G15: True
+   F_1(0120) in Upsilon_2^{mu nu}? [False, False, False, False]
+T(P_3) (9 vertices, MTF True) induced in Upsilon_2^{00,01,10,11}: [True, True, True, True]
+Upsilon_1^{00}: 10 vertices, triangle-free True, MTF False; induced in Upsilon_2^{00}: True
+T(P_3) ~= Upsilon_2^{00} - {3, v, w, y}: True
+F_1(0120) ~= Upsilon_3^{00} - {0, 5, y}: True
+C_5[2]: n=10, MTF True, degrees [4]
+H?q`qjo ~= HKLTE?N (paper's T(P_3,p)): True  degrees [3, 3, 3, 3, 3, 3, 3, 3, 4]

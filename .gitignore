@@ -1,0 +1,16 @@
+.lake/
+*.olean
+__pycache__/
+*.pyc
+*.pkl
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+!lean/axioms.log
+!problem4/*.out
+!computations/out/*.log

@@ -1,0 +1,144 @@
+(a) generator of 4-regular triangle-free graphs on 12 vertices
+   labelled outputs 32418, isomorphism classes 12
+   R0  g6=Ks`Yq?hHPEAF  alpha-check twins=[] chi=3 MTF=False
+   R1  g6=Ks`YaOiHPEAF  alpha-check twins=[] chi=3 MTF=False
+   R2  g6=Ks`QaOkI`MAM  alpha-check twins=[] chi=3 MTF=False
+   R3  g6=Ks`QaOmHPEBB  alpha-check twins=[] chi=3 MTF=False
+   R4  g6=Ks`YQ?rIPIAR  alpha-check twins=[] chi=4 MTF=True
+   R5  g6=Ks`QQ?rJPKBH  alpha-check twins=[] chi=3 MTF=True
+   R6  g6=Ks`Ya_iIPE?f  alpha-check twins=[(1, 3)] chi=3 MTF=False
+   R7  g6=Ks`Qa_mIPQ?r  alpha-check twins=[(1, 3), (2, 4), (5, 6), (9, 10)] chi=3 MTF=False
+   R8  g6=Ks`ya_gI?F_]  alpha-check twins=[(0, 5), (1, 3), (2, 4), (6, 7), (8, 9), (10, 11)] chi=2 MTF=False
+   R9  g6=Ks`qq_gI?J_]  alpha-check twins=[(1, 3), (8, 9)] chi=2 MTF=False
+   R10 g6=Ks`qqOoI?J_]  alpha-check twins=[] chi=2 MTF=False
+   R11 g6=Ks`aqooI?L_m  alpha-check twins=[] chi=2 MTF=False
+   the 12 classes are exactly R0..R11: OK
+   R4 is the Chvatal graph: OK
+   R8 = C6[2]: OK
+(b) the variants
+   number of variants: 94
+   R0  merged=[]                                 types=26 live=18 splits= 1 : hexagon frame forced  h=[0, 1, 3, 7, 8, 11] h'=[2, 4, 5, 6, 9, 10] (types 26, live 18)
+   R1  merged=[]                                 types=24 live=12 splits= 1 : C-obstruction  r=3 r'=7 rest=[2, 3, 7, 8]
+   R2  merged=[]                                 types=22 live=18 splits= 1 : hexagon frame forced  h=[0, 2, 3, 7, 10, 11] h'=[1, 4, 5, 6, 8, 9] (types 22, live 18)
+   R3  merged=[]                                 types=22 live= 6 splits= 0 : C-obstruction  r=1 r'=11 rest=[1, 2, 8, 11]
+   R4  merged=[]                                 types=20 live=20 splits= 2 : R4 (Chvatal frame): see (c)  
+   R5  merged=[]                                 types=18 live=18 splits= 1 : hexagon frame forced  h=[0, 1, 2, 7, 10, 11] h'=[3, 4, 5, 6, 8, 9] (types 18, live 18)
+   R6  merged=[]                                 types=26 live=20 splits= 2 : one mode per split pair => hexagon frame forced  2 mode assignments, modes per pair [2]
+   R6  merged=[(1, 3)]                           types=22 live=16 splits= 1 : hexagon frame forced  h=[0, 1, 2, 5, 10, 11] h'=[1, 4, 6, 7, 8, 9] (types 22, live 16)
+   R7  merged=[]                                 types=25 live=25 splits=16 : one mode per split pair => hexagon frame forced  16 mode assignments, modes per pair [2, 2, 2, 2]
+   R7  merged=[(1, 3)]                           types=21 live=21 splits= 8 : one mode per split pair => hexagon frame forced  8 mode assignments, modes per pair [2, 2, 2]
+   R7  merged=[(2, 4)]                           types=21 live=21 splits= 8 : one mode per split pair => hexagon frame forced  8 mode assignments, modes per pair [2, 2, 2]
+   R7  merged=[(5, 6)]                           types=21 live=21 splits= 8 : one mode per split pair => hexagon frame forced  8 mode assignments, modes per pair [2, 2, 2]
+   R7  merged=[(9, 10)]                          types=21 live=21 splits= 8 : one mode per split pair => hexagon frame forced  8 mode assignments, modes per pair [2, 2, 2]
+   R7  merged=[(1, 3), (2, 4)]                   types=17 live=17 splits= 4 : one mode per split pair => hexagon frame forced  4 mode assignments, modes per pair [2, 2]
+   R7  merged=[(1, 3), (5, 6)]                   types=17 live=17 splits= 4 : one mode per split pair => hexagon frame forced  4 mode assignments, modes per pair [2, 2]
+   R7  merged=[(1, 3), (9, 10)]                  types=17 live=17 splits= 4 : one mode per split pair => hexagon frame forced  4 mode assignments, modes per pair [2, 2]
+   R7  merged=[(2, 4), (5, 6)]                   types=17 live=17 splits= 4 : one mode per split pair => hexagon frame forced  4 mode assignments, modes per pair [2, 2]
+   R7  merged=[(2, 4), (9, 10)]                  types=17 live=17 splits= 4 : one mode per split pair => hexagon frame forced  4 mode assignments, modes per pair [2, 2]
+   R7  merged=[(5, 6), (9, 10)]                  types=17 live=17 splits= 4 : one mode per split pair => hexagon frame forced  4 mode assignments, modes per pair [2, 2]
+   R7  merged=[(1, 3), (2, 4), (5, 6)]           types=13 live=13 splits= 2 : one mode per split pair => hexagon frame forced  2 mode assignments, modes per pair [2]
+   R7  merged=[(1, 3), (2, 4), (9, 10)]          types=13 live=13 splits= 2 : one mode per split pair => hexagon frame forced  2 mode assignments, modes per pair [2]
+   R7  merged=[(1, 3), (5, 6), (9, 10)]          types=13 live=13 splits= 2 : one mode per split pair => hexagon frame forced  2 mode assignments, modes per pair [2]
+   R7  merged=[(2, 4), (5, 6), (9, 10)]          types=13 live=13 splits= 2 : one mode per split pair => hexagon frame forced  2 mode assignments, modes per pair [2]
+   R7  merged=[(1, 3), (2, 4), (5, 6), (9, 10)]  types= 9 live= 9 splits= 1 : hexagon frame forced  h=[0, 1, 2, 5, 9, 11] h'=[1, 2, 5, 7, 8, 9] (types 9, live 9)
+   R8  merged=[]                                 types=33 live= 9 splits=32 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(0, 5)]                           types=25 live= 9 splits=16 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(1, 3)]                           types=25 live= 9 splits=16 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4)]                           types=25 live= 9 splits=16 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(6, 7)]                           types=25 live= 9 splits=16 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(8, 9)]                           types=25 live= 9 splits=16 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(10, 11)]                         types=25 live= 9 splits=16 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(0, 5), (1, 3)]                   types=17 live= 9 splits= 8 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (2, 4)]                   types=17 live= 9 splits= 8 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (6, 7)]                   types=21 live= 9 splits= 8 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (8, 9)]                   types=21 live= 9 splits= 8 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (10, 11)]                 types=17 live= 9 splits= 8 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(1, 3), (2, 4)]                   types=21 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (6, 7)]                   types=17 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (8, 9)]                   types=17 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (10, 11)]                 types=21 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4), (6, 7)]                   types=17 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4), (8, 9)]                   types=17 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4), (10, 11)]                 types=21 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(6, 7), (8, 9)]                   types=21 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(6, 7), (10, 11)]                 types=17 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(8, 9), (10, 11)]                 types=17 live= 9 splits= 8 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4)]           types=13 live= 9 splits= 4 : twins  split pair (6, 7) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (6, 7)]           types=13 live= 9 splits= 4 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (8, 9)]           types=13 live= 9 splits= 4 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (2, 4), (6, 7)]           types=13 live= 9 splits= 4 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (2, 4), (8, 9)]           types=13 live= 9 splits= 4 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (2, 4), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (6, 7), (8, 9)]           types=21 live= 9 splits= 4 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (6, 7), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (8, 9), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(1, 3), (2, 4), (6, 7)]           types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (2, 4), (8, 9)]           types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (2, 4), (10, 11)]         types=21 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (6, 7), (8, 9)]           types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (6, 7), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (8, 9), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4), (6, 7), (8, 9)]           types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4), (6, 7), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4), (8, 9), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(6, 7), (8, 9), (10, 11)]         types=13 live= 9 splits= 4 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4), (6, 7)]   types= 9 live= 9 splits= 2 : twins  split pair (8, 9) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4), (8, 9)]   types= 9 live= 9 splits= 2 : twins  split pair (6, 7) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4), (10, 11)] types=13 live= 9 splits= 2 : twins  split pair (6, 7) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (6, 7), (8, 9)]   types=13 live= 9 splits= 2 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (6, 7), (10, 11)] types= 9 live= 9 splits= 2 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (8, 9), (10, 11)] types= 9 live= 9 splits= 2 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (2, 4), (6, 7), (8, 9)]   types=13 live= 9 splits= 2 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (2, 4), (6, 7), (10, 11)] types= 9 live= 9 splits= 2 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (2, 4), (8, 9), (10, 11)] types= 9 live= 9 splits= 2 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(0, 5), (6, 7), (8, 9), (10, 11)] types=13 live= 9 splits= 2 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(1, 3), (2, 4), (6, 7), (8, 9)]   types= 9 live= 9 splits= 2 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (2, 4), (6, 7), (10, 11)] types=13 live= 9 splits= 2 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (2, 4), (8, 9), (10, 11)] types=13 live= 9 splits= 2 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(1, 3), (6, 7), (8, 9), (10, 11)] types= 9 live= 9 splits= 2 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(2, 4), (6, 7), (8, 9), (10, 11)] types= 9 live= 9 splits= 2 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4), (6, 7), (8, 9)] types= 9 live= 9 splits= 1 : twins  split pair (10, 11) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4), (6, 7), (10, 11)] types= 9 live= 9 splits= 1 : twins  split pair (8, 9) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4), (8, 9), (10, 11)] types= 9 live= 9 splits= 1 : twins  split pair (6, 7) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (6, 7), (8, 9), (10, 11)] types= 9 live= 9 splits= 1 : twins  split pair (2, 4) admits no separator type
+   R8  merged=[(0, 5), (2, 4), (6, 7), (8, 9), (10, 11)] types= 9 live= 9 splits= 1 : twins  split pair (1, 3) admits no separator type
+   R8  merged=[(1, 3), (2, 4), (6, 7), (8, 9), (10, 11)] types= 9 live= 9 splits= 1 : twins  split pair (0, 5) admits no separator type
+   R8  merged=[(0, 5), (1, 3), (2, 4), (6, 7), (8, 9), (10, 11)] types= 9 live= 9 splits= 1 : hexagon frame forced  h=[0, 1, 2, 6, 8, 10] h'=[0, 1, 2, 6, 8, 10] (types 9, live 9)
+   R9  merged=[]                                 types=31 live= 3 splits= 8 : C-obstruction  r=0 r'=10 rest=[0, 6, 10, 11]
+   R9  merged=[(1, 3)]                           types=23 live= 3 splits= 4 : C-obstruction  r=0 r'=10 rest=[0, 6, 10, 11]
+   R9  merged=[(8, 9)]                           types=23 live= 3 splits= 4 : C-obstruction  r=0 r'=10 rest=[0, 6, 10, 11]
+   R9  merged=[(1, 3), (8, 9)]                   types=15 live= 3 splits= 2 : C-obstruction  r=0 r'=10 rest=[0, 6, 10, 11]
+   R10 merged=[]                                 types=30 live= 0 splits= 2 : C-obstruction  r=0 r'=10 rest=[0, 6, 10, 11]
+   R11 merged=[]                                 types=30 live= 0 splits= 0 : C-obstruction  r=0 r'=10 rest=[0, 7, 10, 11]
+   summary:
+      ('R0', 'hexagon frame forced') 1
+      ('R1', 'C-obstruction') 1
+      ('R10', 'C-obstruction') 1
+      ('R11', 'C-obstruction') 1
+      ('R2', 'hexagon frame forced') 1
+      ('R3', 'C-obstruction') 1
+      ('R4', 'R4 (Chvatal frame): see (c)') 1
+      ('R5', 'hexagon frame forced') 1
+      ('R6', 'hexagon frame forced') 1
+      ('R6', 'one mode per split pair => hexagon frame forced') 1
+      ('R7', 'hexagon frame forced') 1
+      ('R7', 'one mode per split pair => hexagon frame forced') 15
+      ('R8', 'hexagon frame forced') 1
+      ('R8', 'twins') 63
+      ('R9', 'C-obstruction') 4
+   total number of mode assignments over split variants of R6, R7: 82
+   R8, all pairs merged: F is a hexagon with c = 2 on it (frame = twice a hexagon frame): OK
+(c) hosts of a Chvatal frame
+   types 20, clone types 12, port types 8: [[0, 5, 7, 11], [0, 5, 8, 9], [0, 6, 9, 10], [1, 2, 4, 11], [1, 3, 9, 10], [1, 4, 8, 10], [2, 3, 4, 7], [2, 5, 6, 7]]
+   no partition of F into three types (chi = 4): OK
+   256 graphs D(P), all twin-free MTF; isomorphism classes: 42
+   normal form: n=12 (x1) Ks`YQ?rIPIAR boundary w=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]  hexagon frames 4  -> ['L1 (Chvatal)']
+   normal form: n=14 (x4) Ms`YQ?rIPIAR`K_e? boundary w=[1, 1, 1, 1, 1, 2, 2, 1, 2, 1, 2, 1, 1, 1]  hexagon frames 3  -> ['L3']
+   normal form: n=14 (x4) Ms`YQ?rIPIAR`KY@_ boundary w=[1, 2, 2, 1, 1, 2, 2, 1, 2, 1, 2, 2, 1, 1]  hexagon frames 2  -> ['L2']
+   normal form: n=15 (x8) Ns`YQ?rIPIAR`K_eL?w boundary w=[1, 2, 2, 1, 1, 3, 3, 1, 3, 1, 3, 2, 2, 1, 1]  hexagon frames 3  -> ['L4']
+   normal form: n=16 (x2) Os`YQ?rIPIAR`P`KL?iPS boundary w=[1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1]  hexagon frames 1  -> ['L6']
+   normal form: n=16 (x2) Os`YQ?rIPIAR`K_eL?xqE boundary w=[1, 2, 1, 2, 1, 2, 2, 2, 2, 1, 2, 2, 1, 1, 1, 1]  hexagon frames 4  -> ['L5']
+   normal form: n=16 (x2) Os`YQ?rIPIAR`P_eHDPqA boundary w=[2, 1, 1, 2, 2, 1, 2, 2, 2, 1, 2, 2, 1, 1, 1, 1]  hexagon frames 0  -> ['X16']
+   classes in normal form: 7 (the other 35 have an integer near-frame with a deficient vertex or t*<1/3)
+ALL CHECKS PASSED

@@ -1,0 +1,12 @@
+Q3 (8 vertices): induced in Upsilon_2^{00}: False  (0.0s)
+Q3 (8 vertices): induced in Upsilon_3^{00}: False  (0.0s)
+Q3 (8 vertices): induced in Upsilon_4^{00}: False  (0.0s)
+Q3 (8 vertices): induced in Upsilon_5^{00}: False  (0.0s)
+Q3 (8 vertices): induced in Upsilon_6^{00}: False  (0.0s)
+Q3 (8 vertices): induced in Upsilon_7^{00}: False  (0.1s)
+Q3 (8 vertices): induced in Upsilon_8^{00}: False  (0.2s)
+Q3 (8 vertices): induced in Upsilon_9^{00}: False  (0.3s)
+
+real	0m0.761s
+user	0m0.314s
+sys	0m0.004s

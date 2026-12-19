@@ -1,0 +1,19 @@
+T15 (15 vertices): induced in Upsilon_2^{00}: False  (0.0s)
+T15 (15 vertices): induced in Upsilon_3^{00}: False  (0.0s)
+T15 (15 vertices): induced in Upsilon_4^{00}: False  (0.0s)
+T15 (15 vertices): induced in Upsilon_5^{00}: False  (0.1s)
+T15 (15 vertices): induced in Upsilon_6^{00}: False  (0.5s)
+T15 (15 vertices): induced in Upsilon_7^{00}: False  (1.0s)
+T15 (15 vertices): induced in Upsilon_8^{00}: False  (1.7s)
+T15 (15 vertices): induced in Upsilon_9^{00}: False  (4.2s)
+T15 (15 vertices): induced in Upsilon_10^{00}: False  (5.8s)
+T15 (15 vertices): induced in Upsilon_11^{00}: False  (8.2s)
+T15 (15 vertices): induced in Upsilon_12^{00}: False  (13.3s)
+T15 (15 vertices): induced in Upsilon_13^{00}: False  (22.2s)
+T15 (15 vertices): induced in Upsilon_14^{00}: False  (49.9s)
+T15 (15 vertices): induced in Upsilon_15^{00}: False  (91.8s)
+T15 (15 vertices): induced in Upsilon_16^{00}: False  (147.2s)
+
+real	5m46.068s
+user	3m33.945s
+sys	0m0.077s

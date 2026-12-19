@@ -1,0 +1,22 @@
+triangle-free graph counts by order: {0: 1, 1: 1, 2: 2, 3: 3, 4: 7, 5: 14, 6: 38, 7: 107, 8: 410} (2s)
+n=2: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 1; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=3: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 1; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=4: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 1; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=5: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 2; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=6: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 3; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=7: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 1; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=8: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 4; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=9: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 6; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=10: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 3; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=11: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 7; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=12: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 16; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=13: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 3; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=14: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 13; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 0 (0s)
+n=15: MTF graphs with delta>=n/3 and Delta>n/3 (distinct (quotient, class-size multiset) keys): 35; not blow-ups of any Andrasfai or Vega graph, empty classes allowed (E-max): 1 (1s)
+    G graph6 NsaCA`_\BoDwFgA{?|? degs [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6] quotient order 15 quotient degs [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6]
+    G isomorphic to H15 = N]CaC?rr?mDWROb_?Fw : True
+counterexamples per n: {2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 1}
+
+real	0m3.024s
+user	0m2.980s
+sys	0m0.004s

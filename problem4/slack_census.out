@@ -1,0 +1,20 @@
+K@HIbAJdTKZ?             |H|=12  no slack blow-up with n <= 21
+M??GhTI`Zo|OlGtO?        |H|=14  least slack n = 21, m = [2, 1, 1, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2, 2], degrees {8: 1, 7: 20}
+MK???@YVDEskNoro?        |H|=14  no slack blow-up with n <= 21
+N???GcdPSDn`zOmcZS?      |H|=15  least slack n = 21, m = [1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2], degrees {8: 5, 7: 16}
+N???WhB_vQ]ONK^CVc?      |H|=15  no slack blow-up with n <= 21
+N]CaC?rr?mDWROb_?Fw      |H|=15  least slack n = 15, m = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], degrees {5: 14, 6: 1}
+OIQ\T_WAOcCfPM?psFM@q    |H|=16  no slack blow-up with n <= 18
+O]N?`@?_??AnHmQuP\?^o    |H|=16  no slack blow-up with n <= 18
+O]oPAA???vdm@{PkOy@oF    |H|=16  no slack blow-up with n <= 18
+O???GO[Gywk[fDgy]gFs?    |H|=16  least slack n = 18, m = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2], degrees {6: 16, 7: 2}
+O]CaC????nd]R[bkE[EW`    |H|=16  least slack n = 18, m = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2], degrees {6: 14, 7: 4}
+P????GGKyfT`rC?x}sFu?~?O |H|=17  no slack blow-up with n <= 18
+P???GSQHYJBRzG|OVPEs_xX? |H|=17  no slack blow-up with n <= 18
+P??GGOTIiTOj]`ygUhEi_{o? |H|=17  least slack n = 18, m = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2], degrees {6: 16, 7: 2}
+P???GcdPSDlhek^A\gDs_ug? |H|=17  no slack blow-up with n <= 18
+P]??WcaOcCBfJURYPm@oopWC |H|=17  no slack blow-up with n <= 18
+
+real	0m3.979s
+user	0m2.753s
+sys	0m0.051s

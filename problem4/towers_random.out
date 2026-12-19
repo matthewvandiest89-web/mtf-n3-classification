@@ -1,0 +1,5 @@
+random strict towers with 9..14 lights (n = 15..20): 400 tested, 128 embeddable, 272 not; Theorem 9.12 (a)-(e) held in all
+
+real	0m31.429s
+user	0m31.419s
+sys	0m0.096s

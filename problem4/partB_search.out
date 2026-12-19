@@ -1,0 +1,24 @@
+n= 3: MTF supergraphs G' = 2, proper spanning subgraphs with delta >= n/3 = 0, counterexamples (up to iso) = 0
+n= 4: MTF supergraphs G' = 1, proper spanning subgraphs with delta >= n/3 = 0, counterexamples (up to iso) = 0
+n= 5: MTF supergraphs G' = 3, proper spanning subgraphs with delta >= n/3 = 0, counterexamples (up to iso) = 0
+n= 6: MTF supergraphs G' = 8, proper spanning subgraphs with delta >= n/3 = 33, counterexamples (up to iso) = 0
+n= 7: MTF supergraphs G' = 2, proper spanning subgraphs with delta >= n/3 = 0, counterexamples (up to iso) = 0
+n= 8: MTF supergraphs G' = 9, proper spanning subgraphs with delta >= n/3 = 208, counterexamples (up to iso) = 1
+    quotient order 8, degrees {3: 8}, edges [(4, 0), (4, 1), (4, 2), (5, 0), (5, 1), (5, 3), (6, 0), (6, 2), (6, 3), (7, 1), (7, 2), (7, 3)]
+n= 9: MTF supergraphs G' = 33, proper spanning subgraphs with delta >= n/3 = 5190, counterexamples (up to iso) = 2
+    quotient order 9, degrees {3: 4, 4: 5}, edges [(5, 0), (5, 1), (5, 2), (5, 3), (6, 0), (6, 1), (6, 2), (6, 4), (7, 0), (7, 1), (7, 3), (7, 4), (8, 0), (8, 2), (8, 3), (8, 4)]
+    quotient order 8, degrees {3: 6, 4: 3}, edges [(5, 0), (5, 1), (5, 2), (5, 3), (6, 0), (6, 1), (6, 2), (6, 4), (7, 0), (7, 1), (7, 3), (7, 4), (8, 2), (8, 3), (8, 4)]
+n=10: MTF supergraphs G' = 4, proper spanning subgraphs with delta >= n/3 = 1545, counterexamples (up to iso) = 2
+    quotient order 10, degrees {4: 8, 5: 2}, edges [(5, 0), (5, 1), (5, 2), (5, 3), (5, 4), (6, 0), (6, 1), (6, 2), (6, 3), (7, 0), (7, 1), (7, 2), (7, 4), (8, 0), (8, 1), (8, 3), (8, 4), (9, 0), (9, 2), (9, 3), (9, 4)]
+    quotient order 10, degrees {4: 10}, edges [(5, 0), (5, 1), (5, 2), (5, 3), (6, 0), (6, 1), (6, 2), (6, 4), (7, 0), (7, 1), (7, 3), (7, 4), (8, 0), (8, 2), (8, 3), (8, 4), (9, 1), (9, 2), (9, 3), (9, 4)]
+n=11: MTF supergraphs G' = 28, proper spanning subgraphs with delta >= n/3 = 64815, counterexamples (up to iso) = 6
+    quotient order 10, degrees {4: 4, 5: 6, 6: 1}, edges [(6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (8, 0), (8, 1), (8, 2), (8, 3), (8, 5), (9, 0), (9, 1), (9, 2), (9, 4), (9, 5), (10, 0), (10, 1), (10, 3), (10, 4), (10, 5)]
+    quotient order 10, degrees {4: 6, 5: 4, 6: 1}, edges [(6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (8, 0), (8, 1), (8, 2), (8, 3), (8, 5), (9, 0), (9, 1), (9, 2), (9, 4), (9, 5), (10, 0), (10, 3), (10, 4), (10, 5)]
+    quotient order 9, degrees {4: 8, 5: 2, 6: 1}, edges [(6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 0), (7, 1), (7, 2), (7, 3), (7, 4), (8, 0), (8, 1), (8, 2), (8, 3), (8, 5), (9, 0), (9, 1), (9, 4), (9, 5), (10, 2), (10, 3), (10, 4), (10, 5)]
+    quotient order 11, degrees {4: 5, 5: 6}, edges [(6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (7, 0), (7, 1), (7, 2), (7, 3), (7, 5), (8, 0), (8, 1), (8, 2), (8, 4), (8, 5), (9, 0), (9, 1), (9, 3), (9, 4), (9, 5), (10, 0), (10, 2), (10, 3), (10, 4), (10, 5)]
+    quotient order 10, degrees {4: 7, 5: 4}, edges [(6, 0), (6, 1), (6, 2), (6, 3), (6, 4), (7, 0), (7, 1), (7, 2), (7, 3), (7, 5), (8, 0), (8, 1), (8, 2), (8, 4), (8, 5), (9, 0), (9, 1), (9, 3), (9, 4), (9, 5), (10, 2), (10, 3), (10, 4), (10, 5)]
+    quotient order 9, degrees {4: 11}, edges [(5, 3), (5, 4), (6, 0), (6, 1), (6, 2), (6, 5), (7, 0), (7, 1), (7, 2), (7, 5), (8, 0), (8, 1), (8, 3), (8, 4), (9, 0), (9, 2), (9, 3), (9, 4), (10, 1), (10, 2), (10, 3), (10, 4)]
+
+real	0m39.350s
+user	0m38.971s
+sys	0m0.016s

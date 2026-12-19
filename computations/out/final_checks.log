@@ -1,0 +1,31 @@
+== 15-vertex blow-ups (one doubled vertex) with delta >= n/3
+L2 admissible doubled vertices: []
+L3 admissible doubled vertices: []
+F_1(01201) admissible doubled vertices: []
+L4 with m=1: min degree 4 n/3 = 5
+== regular blow-ups: positive w with (3A-J)w = 0 ?
+L1 dim null 3 REGULAR blow-up exists, m = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] n = 12 degree 4
+L2 dim null 2 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [7]
+L3 dim null 3 REGULAR blow-up exists, m = [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 2, 2] n = 18 degree 6
+L4 dim null 3 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [0]
+L5 dim null 4 REGULAR blow-up exists, m = [1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2] n = 24 degree 8
+L6 dim null 2 REGULAR blow-up exists, m = [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2] n = 18 degree 6
+X16 dim null 2 REGULAR blow-up exists, m = [2, 1, 1, 2, 2, 1, 1, 2, 2, 1, 1, 1, 2, 1, 2, 2] n = 24 degree 8
+F_1(0120) dim null 1 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [6]
+F_1(01201) dim null 1 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [6]
+F_2(0120) dim null 1 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [6]
+F_2(01201) dim null 1 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [6]
+F_3(0120) dim null 1 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [6]
+F_3(01201) dim null 1 NO regular blow-up; exact certificate (y>=0, y.null=0): True support [6]
+done
+== pairwise non-isomorphism of the exceptional graphs of equal order
+F_1(01201) L2 n = 14 isomorphic: False
+F_1(01201) L3 n = 14 isomorphic: False
+F_2(0120) L5 n = 16 isomorphic: False
+F_2(0120) L6 n = 16 isomorphic: False
+F_2(0120) X16 n = 16 isomorphic: False
+L2 L3 n = 14 isomorphic: False
+L5 L6 n = 16 isomorphic: False
+L5 X16 n = 16 isomorphic: False
+L6 X16 n = 16 isomorphic: False
+ok

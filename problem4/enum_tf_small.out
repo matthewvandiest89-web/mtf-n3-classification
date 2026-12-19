@@ -1,0 +1,19 @@
+n=1: triangle-free graphs 1
+n=2: triangle-free graphs 2, with delta>=n/3 and Delta>n/3: 1, counterexamples: 0  (0.0s)
+n=3: triangle-free graphs 3, with delta>=n/3 and Delta>n/3: 1, counterexamples: 0  (0.0s)
+n=4: triangle-free graphs 7, with delta>=n/3 and Delta>n/3: 1, counterexamples: 0  (0.0s)
+n=5: triangle-free graphs 14, with delta>=n/3 and Delta>n/3: 2, counterexamples: 0  (0.0s)
+n=6: triangle-free graphs 38, with delta>=n/3 and Delta>n/3: 5, counterexamples: 0  (0.0s)
+n=7: triangle-free graphs 107, with delta>=n/3 and Delta>n/3: 1, counterexamples: 0  (0.2s)
+n=8: triangle-free graphs 410, with delta>=n/3 and Delta>n/3: 8, counterexamples: 1  (2.0s)
+   G graph6 G?zTb_ edges [(0, 4), (0, 5), (0, 6), (1, 4), (1, 5), (1, 7), (2, 4), (2, 6), (2, 7), (3, 5), (3, 6), (3, 7)]  quotient order 8 degrees [3] MTF False isomorphic to Q3 True
+n=9: triangle-free graphs 1897, with delta>=n/3 and Delta>n/3: 23, counterexamples: 2  (18.0s)
+   G graph6 H?Betpw edges [(0, 5), (0, 6), (0, 7), (1, 5), (1, 6), (1, 8), (2, 5), (2, 7), (2, 8), (3, 6), (3, 7), (3, 8), (4, 6), (4, 7), (4, 8)]  quotient order 8 degrees [3, 4] MTF False isomorphic to Q3 False
+   G graph6 H?BvUqw edges [(0, 5), (0, 6), (0, 7), (0, 8), (1, 5), (1, 6), (1, 7), (2, 5), (2, 6), (2, 8), (3, 5), (3, 7), (3, 8), (4, 6), (4, 7), (4, 8)]  quotient order 9 degrees [3, 4] MTF False isomorphic to Q3 False
+n=10: triangle-free graphs 12172, with delta>=n/3 and Delta>n/3: 8, counterexamples: 2  (188.6s)
+   G graph6 I?BvUqw]? edges [(0, 5), (0, 6), (0, 7), (0, 8), (1, 5), (1, 6), (1, 7), (1, 9), (2, 5), (2, 6), (2, 8), (2, 9), (3, 5), (3, 7), (3, 8), (3, 9), (4, 6), (4, 7), (4, 8), (4, 9)]  quotient order 10 degrees [4] MTF False isomorphic to Q3 False
+   G graph6 I?BvUqw}? edges [(0, 5), (0, 6), (0, 7), (0, 8), (0, 9), (1, 5), (1, 6), (1, 7), (1, 9), (2, 5), (2, 6), (2, 8), (2, 9), (3, 5), (3, 7), (3, 8), (3, 9), (4, 6), (4, 7), (4, 8), (4, 9)]  quotient order 10 degrees [4, 5] MTF False isomorphic to Q3 False
+
+real	3m28.889s
+user	3m26.153s
+sys	0m0.064s

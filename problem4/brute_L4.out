@@ -1,0 +1,18 @@
+L4 (15 vertices): induced in Upsilon_2^{00}: False  (0.0s)
+L4 (15 vertices): induced in Upsilon_3^{00}: False  (0.0s)
+L4 (15 vertices): induced in Upsilon_4^{00}: False  (0.1s)
+L4 (15 vertices): induced in Upsilon_5^{00}: False  (0.3s)
+L4 (15 vertices): induced in Upsilon_6^{00}: False  (1.4s)
+L4 (15 vertices): induced in Upsilon_7^{00}: False  (4.6s)
+L4 (15 vertices): induced in Upsilon_8^{00}: False  (11.0s)
+L4 (15 vertices): induced in Upsilon_9^{00}: False  (22.8s)
+L4 (15 vertices): induced in Upsilon_10^{00}: False  (66.5s)
+L4 (15 vertices): induced in Upsilon_11^{00}: False  (190.4s)
+L4 (15 vertices): induced in Upsilon_12^{00}: False  (247.4s)
+L4 (15 vertices): induced in Upsilon_13^{00}: False  (386.5s)
+L4 (15 vertices): induced in Upsilon_14^{00}: False  (656.0s)
+L4 (15 vertices): induced in Upsilon_15^{00}: False  (1120.1s)
+
+real	45m7.177s
+user	42m32.236s
+sys	0m1.133s

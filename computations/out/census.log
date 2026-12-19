@@ -1,0 +1,69 @@
+  NF A_ above chi=2 ['A:Gamma_1'] w= [1, 1]
+n=2 {'total': 1, 'above': 1, 'boundary': 0, 'nofull_eq': 0, 'below': 0} families {'above/A': 1} chi {'above/chi2': 1} time 0s
+n=3 {'total': 0, 'above': 0, 'boundary': 0, 'nofull_eq': 0, 'below': 0} families {} chi {} time 0s
+n=4 {'total': 0, 'above': 0, 'boundary': 0, 'nofull_eq': 0, 'below': 0} families {} chi {} time 0s
+  NF DLo above chi=3 ['A:Gamma_2'] w= [1, 1, 1, 1, 1]
+n=5 {'total': 1, 'above': 1, 'boundary': 0, 'nofull_eq': 0, 'below': 0} families {'above/A': 1} chi {'above/chi3': 1} time 0s
+n=6 {'total': 0, 'above': 0, 'boundary': 0, 'nofull_eq': 0, 'below': 0} families {} chi {} time 0s
+n=7 {'total': 0, 'above': 0, 'boundary': 0, 'nofull_eq': 0, 'below': 0} families {} chi {} time 0s
+  NF GHQmco above chi=3 ['A:Gamma_3'] w= [1, 1, 1, 1, 1, 1, 1, 1]
+n=8 {'total': 1, 'above': 1, 'boundary': 0, 'nofull_eq': 0, 'below': 0} families {'above/A': 1} chi {'above/chi3': 1} time 0s
+  NF HKLTE?N boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1]
+n=9 {'total': 1, 'above': 0, 'boundary': 1, 'nofull_eq': 0, 'below': 0} families {'boundary/T': 1} chi {'boundary/chi3': 1} time 0s
+  NF IK?A|WwpG boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 2, 2, 1, 1]
+n=10 {'total': 2, 'above': 0, 'boundary': 1, 'nofull_eq': 0, 'below': 1} families {'boundary/T': 1} chi {'boundary/chi3': 1} time 0s
+  NF J??qZALcvo? above chi=4 ['V:Upsilon_2^11'] w= [169418, 169418, 169418, 169418, 169418, 253746, 253746, 253746, 253746, 253746, 337995]
+  NF J@CajQTieW? boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  NF JHSaDVSdc[? above chi=3 ['A:Gamma_4'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+n=11 {'total': 4, 'above': 2, 'boundary': 1, 'nofull_eq': 1, 'below': 0} families {'above/A': 1, 'above/V': 1, 'boundary/T': 1} chi {'above/chi3': 1, 'above/chi4': 1, 'boundary/chi3': 1} time 0s
+  NF KGHHaaJ`tgZ? boundary chi=4 ['S:L1 (Chvatal)'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  NF K@HIbAJdTKZ? boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  NF K@C_hPK_}i\O above chi=4 ['V:Upsilon_2^01', 'V:Upsilon_2^10'] w= [446, 446, 224, 224, 669, 669, 669, 669, 669, 669, 892, 892]
+  NF KKUi`b?g?V_} boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+n=12 {'total': 8, 'above': 1, 'boundary': 3, 'nofull_eq': 4, 'below': 0} families {'above/V': 1, 'boundary/S': 1, 'boundary/T': 2} chi {'above/chi4': 1, 'boundary/chi3': 2, 'boundary/chi4': 1} time 0s
+  NF LK??A}mMeKF@pD boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1]
+  NF L@S@A?VBtYYowK boundary chi=4 ['F:F_1(0120)'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1]
+  NF L@QTCR?EhXIXXS above chi=4 ['V:Upsilon_2^00'] w= [59292, 19845, 19845, 19845, 19845, 59292, 59292, 59292, 59292, 78995, 78995, 78995, 78995]
+n=13 {'total': 24, 'above': 1, 'boundary': 2, 'nofull_eq': 14, 'below': 7} families {'above/V': 1, 'boundary/F': 1, 'boundary/T': 1} chi {'above/chi4': 1, 'boundary/chi3': 1, 'boundary/chi4': 1} time 0s
+  NF M??GhTI`Zo|OlGtO? boundary chi=3 ['T:strict tower'] w= [4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 5, 5, 5, 5]
+  NF M@?ISKeEZQQpuGxC? boundary chi=4 ['S:L2'] w= [2, 1, 2, 1, 1, 1, 1, 1, 2, 1, 2, 2, 2, 2]
+  NF MHSi`@?`|TYgdWaw? above chi=3 ['A:Gamma_5'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  NF M@Cg`@TYcitSqopo? boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  NF M@?GGPdYcirSwoso? boundary chi=4 ['F:F_1(01201)'] w= [1, 1, 2, 2, 1, 1, 3, 3, 3, 3, 3, 3, 2, 2]
+  NF M???pLKURKQLgk~?? above chi=4 ['V:Upsilon_3^11'] w= [710, 1065, 1775, 1775, 710, 710, 1065, 1065, 2128, 1065, 1065, 2128, 2128, 2485]
+  NF MK???@YVDEskNoro? boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1]
+  NF MK???@[MeIs[Vojo? boundary chi=4 ['S:L3'] w= [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1]
+n=14 {'total': 91, 'above': 2, 'boundary': 6, 'nofull_eq': 41, 'below': 42} families {'above/A': 1, 'above/V': 1, 'boundary/F': 1, 'boundary/S': 2, 'boundary/T': 3} chi {'above/chi3': 1, 'above/chi4': 1, 'boundary/chi3': 3, 'boundary/chi4': 3} time 1s
+  NF NKUilPOKE?S??~An?n_ boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  NF N???GcdPSDn`zOmcZS? boundary chi=3 ['T:strict tower'] w= [3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5]
+  NF N???WhB_vQ]ONK^CVc? boundary chi=3 ['T:strict tower'] w= [1, 1, 3, 1, 1, 1, 3, 3, 2, 2, 3, 3, 1, 1, 1]
+  NF N???YEAYKi}ONW^GVg? boundary chi=4 ['S:L4'] w= [1, 1, 2, 2, 1, 1, 3, 2, 2, 3, 3, 3, 1, 1, 1]
+  NF N]CaC?rr?mDWROb_?Fw boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  NF N@C_hSSIADgMbBtS\S? above chi=4 ['V:Upsilon_3^10'] w= [2353763995, 5875343100, 1180068912, 1180068912, 7046559036, 7046559036, 3525205860, 3525205860, 3525205860, 3525205860, 3525205860, 3525205860, 7046559036, 8220835800, 8220835800]
+  NF N?CaGWSAgeS[pEyI]I? above chi=4 ['V:Upsilon_3^01'] w= [3525205860, 2353763995, 2353763995, 1180068912, 1180068912, 3525205860, 3525205860, 7046559036, 7046559036, 7046559036, 7046559036, 3525205860, 3525205860, 8220835800, 8220835800]
+n=15 {'total': 441, 'above': 2, 'boundary': 5, 'nofull_eq': 141, 'below': 293} families {'above/V': 2, 'boundary/S': 1, 'boundary/T': 4} chi {'above/chi4': 2, 'boundary/chi3': 4, 'boundary/chi4': 1} time 3s
+  NF OHQmcoWGYBAbAe@eSC}@M boundary chi=4 ['S:L5'] w= [2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]
+  NF O@CgOGQGQeKWaN`NYqFR? boundary chi=4 ['S:L6'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  NF OK???@^jpuWwM_pOf?mGT boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1]
+  NF O`Cg`?J@q@oETPY`QhLSS above chi=4 ['V:Upsilon_3^00'] w= [63736, 63736, 63736, 63736, 190437, 190437, 190437, 190437, 190437, 190437, 380874, 380874, 444106, 444106, 444106, 444106]
+  NF O]C_hPAOSOocDYIdgXcX` boundary chi=4 ['X:X16'] w= [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2]
+  NF OIQ\T_WAOcCfPM?psFM@q boundary chi=3 ['T:strict tower'] w= [2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1]
+  NF O]N?`@?_??AnHmQuP\?^o boundary chi=3 ['T:strict tower'] w= [2, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1]
+  NF O@Si_?_O?NamA{isYkF?[ boundary chi=4 ['F:F_2(0120)'] w= [1, 2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 3, 3, 2]
+  NF O]oPAA???vdm@{PkOy@oF boundary chi=3 ['T:strict tower'] w= [1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 2]
+  NF O???GO[Gywk[fDgy]gFs? boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  NF O]CaC????nd]R[bkE[EW` boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+n=16 {'total': 2728, 'above': 1, 'boundary': 10, 'nofull_eq': 542, 'below': 2175} families {'above/V': 1, 'boundary/F': 1, 'boundary/S': 2, 'boundary/T': 6, 'boundary/X': 1} chi {'above/chi4': 1, 'boundary/chi3': 6, 'boundary/chi4': 4} time 13s
+  NF P????GGKyfT`rC?x}sFu?~?O boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1]
+  NF P???GSQHYJBRzG|OVPEs_xX? boundary chi=3 ['T:strict tower'] w= [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2]
+  NF P????STLQTko\OYgPEsaY~_? above chi=4 ['V:Upsilon_4^11'] w= [8747370632, 13112834735, 13112834735, 34914754160, 34914754160, 8747370632, 8747370632, 13112834735, 13112834735, 13112834735, 13112834735, 39280150840, 13112834735, 13112834735, 39280150840, 39280150840, 43638715120]
+  NF P??GGOTIiTOj]`ygUhEi_{o? boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  NF P???GcdPSDlhek^A\gDs_ug? boundary chi=3 ['T:strict tower'] w= [2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3]
+  NF P_??GSyLPwGF_MU_kgSsHhPO boundary chi=4 ['F:F_2(01201)'] w= [1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 5, 5, 5, 5, 5, 5]
+  NF P]??WcaOcCBfJURYPm@oopWC boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 4, 4]
+  NF P@CghOOGAilSdTiiW]ET_p[? boundary chi=3 ['T:strict tower'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1]
+  NF PHSihPOGA?On_}iiYiCioam? above chi=3 ['A:Gamma_6'] w= [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+n=17 {'total': 22078, 'above': 2, 'boundary': 7, 'nofull_eq': 2334, 'below': 19735} families {'above/A': 1, 'above/V': 1, 'boundary/F': 1, 'boundary/T': 6} chi {'above/chi3': 1, 'above/chi4': 1, 'boundary/chi3': 6, 'boundary/chi4': 1} time 84s
+TOTAL graphs 25380
+normal form 50 boundary 36
+PROBLEMS (graphs fitting no family / several families / inconsistent): []

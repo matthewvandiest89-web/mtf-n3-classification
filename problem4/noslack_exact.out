@@ -1,0 +1,50 @@
+HKLTE?N                    n= 9 strict tower       slack possible at  1 vertices, exact no-slack certificate at  8 vertices
+IK?A|WwpG                  n=10 strict tower       slack possible at  4 vertices, exact no-slack certificate at  6 vertices
+J@CajQTieW?                n=11 strict tower       slack possible at  5 vertices, exact no-slack certificate at  6 vertices
+KGHHaaJ`tgZ?               n=12 L1 (Chvatal)       slack possible at  0 vertices, exact no-slack certificate at 12 vertices
+K@HIbAJdTKZ?               n=12 strict tower       slack possible at  0 vertices, exact no-slack certificate at 12 vertices
+KKUi`b?g?V_}               n=12 strict tower       slack possible at  4 vertices, exact no-slack certificate at  8 vertices
+LK??A}mMeKF@pD             n=13 strict tower       slack possible at  7 vertices, exact no-slack certificate at  6 vertices
+L@S@A?VBtYYowK             n=13 F_1(0120)          slack possible at  7 vertices, exact no-slack certificate at  6 vertices
+M??GhTI`Zo|OlGtO?          n=14 strict tower       slack possible at  2 vertices, exact no-slack certificate at 12 vertices
+M@?ISKeEZQQpuGxC?          n=14 L2                 slack possible at  2 vertices, exact no-slack certificate at 12 vertices
+M@Cg`@TYcitSqopo?          n=14 strict tower       slack possible at  8 vertices, exact no-slack certificate at  6 vertices
+M@?GGPdYcirSwoso?          n=14 F_1(01201)         slack possible at  8 vertices, exact no-slack certificate at  6 vertices
+MK???@YVDEskNoro?          n=14 strict tower       slack possible at  0 vertices, exact no-slack certificate at 14 vertices
+MK???@[MeIs[Vojo?          n=14 L3                 slack possible at  0 vertices, exact no-slack certificate at 14 vertices
+NKUilPOKE?S??~An?n_        n=15 strict tower       slack possible at  7 vertices, exact no-slack certificate at  8 vertices
+N???GcdPSDn`zOmcZS?        n=15 strict tower       slack possible at  3 vertices, exact no-slack certificate at 12 vertices
+N???WhB_vQ]ONK^CVc?        n=15 strict tower       slack possible at  1 vertices, exact no-slack certificate at 14 vertices
+N???YEAYKi}ONW^GVg?        n=15 L4                 slack possible at  1 vertices, exact no-slack certificate at 14 vertices
+N]CaC?rr?mDWROb_?Fw        n=15 strict tower       slack possible at  3 vertices, exact no-slack certificate at 12 vertices
+OHQmcoWGYBAbAe@eSC}@M      n=16 L5                 slack possible at  0 vertices, exact no-slack certificate at 16 vertices
+O@CgOGQGQeKWaN`NYqFR?      n=16 L6                 slack possible at  0 vertices, exact no-slack certificate at 16 vertices
+OK???@^jpuWwM_pOf?mGT      n=16 strict tower       slack possible at 10 vertices, exact no-slack certificate at  6 vertices
+O]C_hPAOSOocDYIdgXcX`      n=16 X16                slack possible at  0 vertices, exact no-slack certificate at 16 vertices
+OIQ\T_WAOcCfPM?psFM@q      n=16 strict tower       slack possible at  0 vertices, exact no-slack certificate at 16 vertices
+O]N?`@?_??AnHmQuP\?^o      n=16 strict tower       slack possible at  1 vertices, exact no-slack certificate at 15 vertices
+O@Si_?_O?NamA{isYkF?[      n=16 F_2(0120)          slack possible at 10 vertices, exact no-slack certificate at  6 vertices
+O]oPAA???vdm@{PkOy@oF      n=16 strict tower       slack possible at  4 vertices, exact no-slack certificate at 12 vertices
+O???GO[Gywk[fDgy]gFs?      n=16 strict tower       slack possible at  4 vertices, exact no-slack certificate at 12 vertices
+O]CaC????nd]R[bkE[EW`      n=16 strict tower       slack possible at  4 vertices, exact no-slack certificate at 12 vertices
+P????GGKyfT`rC?x}sFu?~?O   n=17 strict tower       slack possible at  3 vertices, exact no-slack certificate at 14 vertices
+P???GSQHYJBRzG|OVPEs_xX?   n=17 strict tower       slack possible at  3 vertices, exact no-slack certificate at 14 vertices
+P??GGOTIiTOj]`ygUhEi_{o?   n=17 strict tower       slack possible at  5 vertices, exact no-slack certificate at 12 vertices
+P???GcdPSDlhek^A\gDs_ug?   n=17 strict tower       slack possible at  5 vertices, exact no-slack certificate at 12 vertices
+P_??GSyLPwGF_MU_kgSsHhPO   n=17 F_2(01201)         slack possible at 11 vertices, exact no-slack certificate at  6 vertices
+P]??WcaOcCBfJURYPm@oopWC   n=17 strict tower       slack possible at  5 vertices, exact no-slack certificate at 12 vertices
+P@CghOOGAilSdTiiW]ET_p[?   n=17 strict tower       slack possible at 11 vertices, exact no-slack certificate at  6 vertices
+boundary graphs: 36
+admit no slack (exact certificate at every vertex): 8
+    KGHHaaJ`tgZ? ['S:L1 (Chvatal)']
+    K@HIbAJdTKZ? ['T:strict tower']
+    MK???@YVDEskNoro? ['T:strict tower']
+    MK???@[MeIs[Vojo? ['S:L3']
+    OHQmcoWGYBAbAe@eSC}@M ['S:L5']
+    O@CgOGQGQeKWaN`NYqFR? ['S:L6']
+    O]C_hPAOSOocDYIdgXcX` ['X:X16']
+    OIQ\T_WAOcCfPM?psFM@q ['T:strict tower']
+
+real	0m1.793s
+user	0m1.786s
+sys	0m0.055s
